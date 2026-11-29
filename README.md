@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,219 · **Forks**: 737 · **Open issues**: 481 · **Contributors**: 182
+- **Stars**: 2,219 · **Forks**: 739 · **Open issues**: 482 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 628 · **Open PRs**: 70 · **Closed issues**: 434 · **Open issues**: 47 · **Commits**: 3038
+- **Releases**: 42 · **Merged PRs**: 628 · **Open PRs**: 71 · **Closed issues**: 434 · **Open issues**: 48 · **Commits**: 3038
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 1 | 29 | 1 | 4 | 1 |
-| last60d | 2026-09-29 | 1 | 38 | 45 | 3 | 11 | 34 |
-| 90d | 2026-08-30 | 1 | 46 | 52 | 6 | 13 | 35 |
-| last180d | 2026-06-01 | 3 | 119 | 65 | 11 | 21 | 76 |
-| 360d | 2025-12-03 | 4 | 173 | 66 | 40 | 23 | 122 |
-| last720d | 2024-12-08 | 6 | 221 | 69 | 79 | 30 | 176 |
+| 30d | 2026-10-30 | 0 | 1 | 29 | 1 | 5 | 0 |
+| last60d | 2026-09-30 | 1 | 38 | 46 | 3 | 12 | 33 |
+| 90d | 2026-08-31 | 1 | 46 | 53 | 6 | 14 | 34 |
+| last180d | 2026-06-02 | 3 | 119 | 66 | 11 | 22 | 76 |
+| 360d | 2025-12-04 | 4 | 173 | 67 | 40 | 24 | 120 |
+| last720d | 2024-12-09 | 6 | 221 | 70 | 79 | 31 | 176 |
 
 ## Release assets
 
@@ -72,6 +72,25 @@ Lowest-scoring checks:
 | [c-ares-1.34.9.intoto.jsonl](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.intoto.jsonl) | 14.9 KiB | `other` |
 | [c-ares-1.34.9.tar.gz](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz) | 1.0 MiB | `native/unknown` |
 | [c-ares-1.34.9.tar.gz.asc](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz.asc) | 265 B | `other` |
+
+## Distribution status
+
+Reported by **341** distros on [repology.org](https://repology.org/project/c-ares). **105** are ✅ on the latest upstream release, **154** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.34.9` | ✅ latest |
+| Debian 14 | `1.34.9` | ✅ latest |
+| Debian 13 | `1.34.9` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.34.6` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
+| Arch | `1.34.9` | ✅ latest |
+| Homebrew | `1.34.9` | ✅ latest |
+| Fedora rawhide | `1.34.9` | ✅ latest |
+| Nix unstable | `1.34.9` | ✅ latest |
+| Void | `1.34.9` | ✅ latest |
+| Alpine edge | `1.34.9` | ✅ latest |
+| openSUSE Tumbleweed | `1.34.9` | ✅ latest |
 
 ## Improve this data
 
@@ -82,4 +101,4 @@ Install metadata for c-ares lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:28:45Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:03:23Z._
