@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,220 · **Forks**: 742 · **Open issues**: 486 · **Contributors**: 200
+- **Stars**: 2,220 · **Forks**: 744 · **Open issues**: 486 · **Contributors**: 200
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 658 · **Open PRs**: 34 · **Closed issues**: 444 · **Open issues**: 42 · **Commits**: 3068
+- **Releases**: 42 · **Merged PRs**: 658 · **Open PRs**: 36 · **Closed issues**: 444 · **Open issues**: 42 · **Commits**: 3068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 20 | 5 | 5 | 4 | 30 |
-| last60d | 2026-10-02 | 1 | 61 | 16 | 9 | 10 | 63 |
-| 90d | 2026-09-02 | 1 | 71 | 20 | 12 | 11 | 64 |
-| last180d | 2026-06-04 | 3 | 149 | 29 | 20 | 17 | 106 |
-| 360d | 2025-12-06 | 4 | 203 | 30 | 49 | 19 | 150 |
-| last720d | 2024-12-11 | 6 | 249 | 33 | 89 | 25 | 206 |
+| 30d | 2026-11-02 | 0 | 18 | 6 | 5 | 4 | 30 |
+| last60d | 2026-10-03 | 1 | 61 | 18 | 9 | 10 | 63 |
+| 90d | 2026-09-03 | 1 | 71 | 21 | 12 | 11 | 64 |
+| last180d | 2026-06-05 | 3 | 148 | 31 | 20 | 17 | 106 |
+| 360d | 2025-12-07 | 4 | 203 | 32 | 49 | 19 | 150 |
+| last720d | 2024-12-12 | 6 | 246 | 35 | 89 | 25 | 203 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for c-ares lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:25:27Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:27:09Z._
