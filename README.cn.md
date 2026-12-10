@@ -48,22 +48,22 @@ x install c-ares
 
 ## 流行度
 
-- **Star**: 2,223 · **Fork**: 758 · **开放 issue**: 490 · **贡献者**: 209
+- **Star**: 2,223 · **Fork**: 759 · **开放 issue**: 490 · **贡献者**: 209
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 672 · **开放 PR**: 37 · **已关闭 issue**: 447 · **开放 issue**: 43 · **提交数**: 3082
+- **发布数**: 42 · **已合并 PR**: 672 · **开放 PR**: 42 · **已关闭 issue**: 447 · **开放 issue**: 43 · **提交数**: 3082
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 30 | 10 | 4 | 5 | 44 |
-| last60d | 2026-10-10 | 1 | 72 | 22 | 10 | 10 | 77 |
-| 90d | 2026-09-10 | 1 | 84 | 25 | 13 | 12 | 78 |
-| last180d | 2026-06-12 | 3 | 159 | 31 | 22 | 19 | 120 |
-| 360d | 2025-12-14 | 3 | 214 | 33 | 50 | 21 | 164 |
-| last720d | 2024-12-19 | 5 | 253 | 36 | 91 | 27 | 207 |
+| 30d | 2026-11-10 | 0 | 29 | 15 | 4 | 5 | 44 |
+| last60d | 2026-10-11 | 1 | 72 | 27 | 10 | 10 | 77 |
+| 90d | 2026-09-11 | 1 | 84 | 30 | 13 | 12 | 78 |
+| last180d | 2026-06-13 | 3 | 159 | 36 | 22 | 19 | 120 |
+| 360d | 2025-12-15 | 3 | 214 | 38 | 49 | 21 | 164 |
+| last720d | 2024-12-20 | 5 | 253 | 41 | 91 | 27 | 207 |
 
 ## Release 资产
 
@@ -72,25 +72,6 @@ x install c-ares
 | [c-ares-1.34.9.intoto.jsonl](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.intoto.jsonl) | 14.9 KiB | `other` |
 | [c-ares-1.34.9.tar.gz](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz) | 1.0 MiB | `native/unknown` |
 | [c-ares-1.34.9.tar.gz.asc](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz.asc) | 265 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/c-ares) 上共有 **342** 个发行版报告此项目。**111** 个 ✅ 已是最新上游版本，**150** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.34.9` | ✅ latest |
-| Debian 14 | `1.34.9` | ✅ latest |
-| Debian 13 | `1.34.9` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.34.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
-| Arch | `1.34.9` | ✅ latest |
-| Homebrew | `1.34.9` | ✅ latest |
-| Fedora rawhide | `1.17.2` | ⚠️ outdated |
-| Nix unstable | `1.34.9` | ✅ latest |
-| Void | `1.34.9` | ✅ latest |
-| Alpine edge | `1.34.9` | ✅ latest |
-| openSUSE Tumbleweed | `1.34.9` | ✅ latest |
 
 ## 改进这些数据
 
@@ -101,4 +82,4 @@ c-ares 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:53:02Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T15:40:37Z._
