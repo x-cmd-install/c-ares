@@ -14,13 +14,13 @@ x install c-ares
 
 ## Code insight
 
-Total: **70,078** lines of code across **208** files in the top 5 languages.
+Total: **71,093** lines of code across **208** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 40,160 | 7,154 | 6,694 | 104 |
-| Cpp | 21,035 | 2,727 | 2,863 | 26 |
-| CHeader | 5,048 | 5,363 | 1,412 | 47 |
+| C | 40,350 | 7,177 | 6,722 | 104 |
+| Cpp | 21,850 | 2,795 | 2,969 | 26 |
+| CHeader | 5,058 | 5,402 | 1,417 | 47 |
 | M4 | 1,537 | 1,040 | 400 | 20 |
 | CMake | 1,473 | 497 | 417 | 11 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.34.9` (2026-10-20)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,224 · **Forks**: 770 · **Open issues**: 492 · **Contributors**: 218
+- **Stars**: 2,224 · **Forks**: 776 · **Open issues**: 492 · **Contributors**: 223
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 687 · **Open PRs**: 37 · **Closed issues**: 449 · **Open issues**: 43 · **Commits**: 3097
+- **Releases**: 42 · **Merged PRs**: 699 · **Open PRs**: 45 · **Closed issues**: 450 · **Open issues**: 42 · **Commits**: 3109
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 39 | 15 | 4 | 7 | 59 |
-| last60d | 2026-10-15 | 1 | 86 | 23 | 11 | 10 | 60 |
-| 90d | 2026-09-15 | 1 | 99 | 25 | 14 | 13 | 93 |
-| last180d | 2026-06-17 | 3 | 174 | 31 | 23 | 20 | 135 |
-| 360d | 2025-12-19 | 3 | 229 | 33 | 50 | 22 | 179 |
-| last720d | 2024-12-24 | 5 | 268 | 36 | 92 | 27 | 222 |
+| 30d | 2026-11-15 | 0 | 50 | 25 | 4 | 7 | 71 |
+| last60d | 2026-10-16 | 1 | 98 | 32 | 12 | 9 | 72 |
+| 90d | 2026-09-16 | 1 | 111 | 34 | 14 | 12 | 105 |
+| last180d | 2026-06-18 | 3 | 186 | 39 | 24 | 19 | 147 |
+| 360d | 2025-12-20 | 3 | 241 | 41 | 51 | 21 | 191 |
+| last720d | 2024-12-25 | 5 | 280 | 44 | 92 | 26 | 234 |
 
 ## Release assets
 
@@ -72,25 +72,6 @@ Lowest-scoring checks:
 | [c-ares-1.34.9.intoto.jsonl](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.intoto.jsonl) | 14.9 KiB | `other` |
 | [c-ares-1.34.9.tar.gz](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz) | 1.0 MiB | `native/unknown` |
 | [c-ares-1.34.9.tar.gz.asc](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz.asc) | 265 B | `other` |
-
-## Distribution status
-
-Reported by **342** distros on [repology.org](https://repology.org/project/c-ares). **111** are ✅ on the latest upstream release, **150** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.34.9` | ✅ latest |
-| Debian 14 | `1.34.9` | ✅ latest |
-| Debian 13 | `1.34.9` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.34.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
-| Arch | `1.34.9` | ✅ latest |
-| Homebrew | `1.34.9` | ✅ latest |
-| Fedora rawhide | `1.34.9` | ✅ latest |
-| Nix unstable | `1.34.9` | ✅ latest |
-| Void | `1.34.9` | ✅ latest |
-| Alpine edge | `1.34.9` | ✅ latest |
-| openSUSE Tumbleweed | `1.34.9` | ✅ latest |
 
 ## Improve this data
 
@@ -101,4 +82,4 @@ Install metadata for c-ares lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:58:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:25:59Z._
