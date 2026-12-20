@@ -14,12 +14,12 @@ x install c-ares
 
 ## Code insight
 
-Total: **72,399** lines of code across **208** files in the top 5 languages.
+Total: **72,466** lines of code across **208** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 40,736 | 7,188 | 6,598 | 104 |
-| Cpp | 22,760 | 2,924 | 3,089 | 26 |
+| C | 40,742 | 7,217 | 6,599 | 104 |
+| Cpp | 22,821 | 2,933 | 3,100 | 26 |
 | CHeader | 5,068 | 5,469 | 1,421 | 47 |
 | M4 | 1,537 | 1,040 | 400 | 20 |
 | CMake | 1,473 | 497 | 417 | 11 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.34.9` (2026-10-20)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,225 · **Forks**: 784 · **Open issues**: 493 · **Contributors**: 228
+- **Stars**: 2,226 · **Forks**: 786 · **Open issues**: 493 · **Contributors**: 228
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 711 · **Open PRs**: 40 · **Closed issues**: 451 · **Open issues**: 42 · **Commits**: 3121
+- **Releases**: 42 · **Merged PRs**: 715 · **Open PRs**: 38 · **Closed issues**: 451 · **Open issues**: 42 · **Commits**: 3125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 59 | 20 | 5 | 7 | 83 |
-| last60d | 2026-10-19 | 1 | 79 | 26 | 12 | 9 | 84 |
-| 90d | 2026-09-19 | 1 | 121 | 29 | 15 | 12 | 117 |
-| last180d | 2026-06-21 | 3 | 198 | 34 | 25 | 19 | 159 |
-| 360d | 2025-12-23 | 3 | 252 | 36 | 51 | 21 | 203 |
-| last720d | 2024-12-28 | 5 | 288 | 39 | 93 | 26 | 244 |
+| 30d | 2026-11-20 | 0 | 63 | 18 | 3 | 7 | 87 |
+| last60d | 2026-10-21 | 0 | 79 | 24 | 11 | 9 | 88 |
+| 90d | 2026-09-21 | 1 | 125 | 27 | 14 | 11 | 121 |
+| last180d | 2026-06-23 | 3 | 202 | 31 | 25 | 19 | 163 |
+| 360d | 2025-12-25 | 3 | 256 | 34 | 51 | 21 | 207 |
+| last720d | 2024-12-30 | 5 | 290 | 37 | 92 | 26 | 246 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for c-ares lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:24:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:04:00Z._
