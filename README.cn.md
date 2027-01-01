@@ -14,14 +14,14 @@ x install c-ares
 
 ## 代码洞察
 
-合计: **85,964** 行代码（覆盖前 5 种语言、共 **217** 个文件）。
+合计: **88,648** 行代码（覆盖前 5 种语言、共 **219** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 44,076 | 8,152 | 7,269 | 108 |
-| Cpp | 32,251 | 4,065 | 4,411 | 29 |
-| CHeader | 5,473 | 6,324 | 1,560 | 49 |
-| CMake | 1,682 | 540 | 438 | 11 |
+| C | 45,100 | 8,383 | 7,434 | 110 |
+| Cpp | 33,845 | 4,185 | 4,606 | 29 |
+| CHeader | 5,560 | 6,588 | 1,588 | 49 |
+| CMake | 1,657 | 537 | 438 | 11 |
 | M4 | 1,537 | 1,040 | 400 | 20 |
 
 ## OpenSSF Scorecard 评分
@@ -43,27 +43,27 @@ x install c-ares
 ## 发布
 
 - **最新版本**: `v1.34.9` (2026-10-20)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 2,231 · **Fork**: 824 · **开放 issue**: 495 · **贡献者**: 263
+- **Star**: 2,231 · **Fork**: 826 · **开放 issue**: 495 · **贡献者**: 264
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 883 · **开放 PR**: 37 · **已关闭 issue**: 459 · **开放 issue**: 36 · **提交数**: 3255
+- **发布数**: 42 · **已合并 PR**: 897 · **开放 PR**: 30 · **已关闭 issue**: 459 · **开放 issue**: 36 · **提交数**: 3269
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 210 | 32 | 1 | 6 | 186 |
-| last60d | 2026-11-01 | 0 | 234 | 33 | 9 | 7 | 217 |
-| 90d | 2026-10-02 | 1 | 283 | 33 | 16 | 10 | 250 |
-| last180d | 2026-07-04 | 3 | 352 | 34 | 29 | 13 | 255 |
-| 360d | 2026-01-05 | 3 | 419 | 36 | 58 | 16 | 332 |
-| last720d | 2025-01-10 | 5 | 453 | 37 | 98 | 21 | 370 |
+| 30d | 2026-12-02 | 0 | 222 | 25 | 1 | 6 | 200 |
+| last60d | 2026-11-02 | 0 | 245 | 26 | 9 | 7 | 231 |
+| 90d | 2026-10-03 | 1 | 297 | 26 | 16 | 10 | 264 |
+| last180d | 2026-07-05 | 3 | 333 | 27 | 29 | 13 | 269 |
+| 360d | 2026-01-06 | 3 | 433 | 29 | 58 | 16 | 346 |
+| last720d | 2025-01-11 | 5 | 467 | 30 | 98 | 21 | 384 |
 
 ## Release 资产
 
@@ -72,25 +72,6 @@ x install c-ares
 | [c-ares-1.34.9.intoto.jsonl](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.intoto.jsonl) | 14.9 KiB | `other` |
 | [c-ares-1.34.9.tar.gz](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz) | 1.0 MiB | `native/unknown` |
 | [c-ares-1.34.9.tar.gz.asc](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz.asc) | 265 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/c-ares) 上共有 **345** 个发行版报告此项目。**114** 个 ✅ 已是最新上游版本，**149** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.34.9` | ✅ latest |
-| Debian 14 | `1.34.9` | ✅ latest |
-| Debian 13 | `1.34.9` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.34.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
-| Arch | `1.34.9` | ✅ latest |
-| Homebrew | `1.34.9` | ✅ latest |
-| Fedora rawhide | `1.34.9` | ✅ latest |
-| Nix unstable | `1.34.9` | ✅ latest |
-| Void | `1.34.9` | ✅ latest |
-| Alpine edge | `1.34.9` | ✅ latest |
-| openSUSE Tumbleweed | `1.34.9` | ✅ latest |
 
 ## 改进这些数据
 
@@ -101,4 +82,4 @@ c-ares 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:36:30Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:03:17Z._
